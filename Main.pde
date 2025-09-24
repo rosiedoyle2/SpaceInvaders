@@ -2,7 +2,7 @@
 PImage invader;
 PImage exploding;
 Shooter theShooter;
-Alien[] aliens = new Alien [10];
+Alien[] aliens = new Alien [15];
 Bomb theBomb;
 alienBomb theAlienBomb;
 int x = 20;
@@ -58,3 +58,4 @@ void mousePressed()
 {
   theBullet = new Bullet(mouseX-BULLETSIZE/2, SCREENY-SHOOTERHEIGHT-MARGIN-POINTERHEIGHT);
 }
+
