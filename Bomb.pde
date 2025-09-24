@@ -12,7 +12,7 @@ class Bomb{
  
  void move()
  {
-   if(!onScreen)
+   if(mousePressed)
    {
      y = y + 5;
    }
