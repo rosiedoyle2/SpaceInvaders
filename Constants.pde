@@ -1,0 +1,14 @@
+final int SCREENY = 400;
+final int SCREENX = 400;
+final int SHOOTERHEIGHT = 20;
+final int SHOOTERWIDTH = 60;
+final int POINTERHEIGHT = 20;
+final int POINTERWIDTH = 20;
+final int MARGIN = 10;
+final int ALIEN_ALIVE=0;
+final int ALIEN_DEAD=6;
+final int BULLETSIZE = 5;
+final int FORWARD = 1;
+final int BACKWARD = 0;
+final int BOMBRADIUS = 20;
+final int ALIENBOMB = 20;
